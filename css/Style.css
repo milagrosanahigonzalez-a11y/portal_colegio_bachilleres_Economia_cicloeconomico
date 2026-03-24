@@ -1,0 +1,114 @@
+.Presentacion{
+    color:darkolivegreen;
+    font-size: 2em;
+    font-family: serif,sans-serif;
+}
+
+.Habilidades{
+    color: darkslateblue;
+    font-size: 2em;
+    font-family: inherit,sans-serif;
+}
+
+.Hobbies{
+    color:darkblue;
+    font-size: 1em;
+    font-family: cursive,sans-serif;
+}
+
+.FortalezasyDebilidades{
+    color:darkred;
+    font-size: 1em;
+    font-family: fantasy,sans-serif;
+}
+
+.table,td,th{
+    border: 1px black solid;
+    color: cadetblue;
+    font-size: 2em;
+    font-family: sans-serif;
+}
+.Fortaleza1{
+    text-align: center;
+    border: groove;
+    color: brown;
+    font-size: 1em;
+    font-family: sans-serif;
+}
+.Fortaleza2{
+    text-align: center;
+    border: dashed;
+    color: chocolate;
+    font-size: 1em;
+    font-family: sans-serif;
+}
+.Fortaleza3{
+    text-align: end;
+    border: solid;
+    color: darkgoldenrod;
+    font-size: 1em;
+    font-family: sans-serif;
+}
+.Fortaleza4{
+    text-align: justify;
+    border: double;
+    color: crimson;
+    font-size: 1em;
+    font-family: sans-serif;
+}
+.Fortaleza5{
+    text-align: left;
+    border: groove;
+    color: rosybrown;
+    font-size: 1em;
+    font-family: sans-serif;
+    
+}
+.Fortaleza6{
+    text-align: justify;
+    border: dashed;
+    color: bisque;
+    font-size: 1em;
+    font-family: sans-serif;
+    
+}
+.Fortaleza7{
+    text-align: right;
+    border: ridge;
+    color: gainsboro;
+    font-size: 1em;
+    font-family: sans-serif;
+    
+}
+.Debilidad1{
+    text-align: right;
+    border: double; 
+    color: skyblue;
+    font-size: 1em;
+    font-family: sans-serif;
+}
+
+.Debilidad2{
+    text-align: left;
+    border: solid;
+    color: black;
+    font-size: 1em;
+    font-family: sans-serif;
+}
+
+.Debilidad3{
+    text-align: center;
+    border: dashed;
+    color: royalblue;
+    font-size: 1em;
+    font-family: sans-serif;
+}
+
+.Debilidad4{
+    text-align: justify;
+    border: groove;
+    color: darkgreen;
+    font-size: 1em;
+    font-family: sans-serif;
+}
+
